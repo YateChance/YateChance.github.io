@@ -118,7 +118,7 @@ export default function Profile({ author, social, features, researchInterests }:
                     alt={author.name}
                     fill
                     sizes="256px"
-                    className="object-cover object-center"
+                    className="object-cover object-top"
                     priority
                 />
             </div>

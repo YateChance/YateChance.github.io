@@ -29,7 +29,7 @@ npm run dev
 
 在两份 `config.toml` 中分别修改 `[site]` 的 `title`、`description` 和 `[author]` 的 `name`、`title`、`institution`。
 
-头像放入 `public/avatar.jpg`，然后把两份配置中的 `avatar` 改为 `/avatar.jpg`。目前使用抽象机器人图标，没有使用参考站人物照片。
+中英文主页共用头像 `public/avatar.jpg`，由两份配置中的 `avatar` 指定。
 
 在 `[social]` 下按需添加：
 
